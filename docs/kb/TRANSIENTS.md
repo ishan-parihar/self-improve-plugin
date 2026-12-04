@@ -8,3 +8,4 @@ drifts from it is a row that lies.
 |---|---|---|---|---|
 
 | `docs/plans/2026-11-25-close-the-self-improve-audit-gaps-quoting-safe-records-calla.md` | open | — | — | 2026-11-24T23:42 |
+| `docs/plans/2026-11-25-add-the-dream-stage-consolidate-memory-at-session-end.md` | open | — | — | 2026-12-04T23:35 |
